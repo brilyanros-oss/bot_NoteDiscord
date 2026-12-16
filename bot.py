@@ -59,8 +59,8 @@ FORUM_CHANNEL_ID = 1582840342162440222      # ID forum channel tujuan
 
 TAG_TODO = "To-do"
 TAG_WA = "Kontak WA"
-TAG_NOTE = "Note Ngawur"
-TAG_DONE = "Selesai"
+TAG_NOTE = "Note"
+TAG_DONE = "Done"
 
 BOT_TOKEN = os.environ.get("DISCORD_BOT_TOKEN", "TARUH_TOKEN_DI_SINI_JIKA_TIDAK_PAKAI_ENV")
 # ============================================================================
